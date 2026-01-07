@@ -99,6 +99,12 @@ quill export --latest --notes | pbcopy
 - macOS (Quill is a macOS app)
 - Quill Meetings app with existing meeting data
 
+## Security Notes
+
+- This tool reads your local Quill database containing meeting transcripts
+- Transcripts may contain sensitive business information
+- Output goes to stdout - be mindful when redirecting to files or piping to other tools
+
 ## License
 
 MIT

@@ -13,7 +13,8 @@ export class QuillDb {
     since?: number;
     search?: string;
   } = {}): Meeting[] {
-    const { limit = 20, since, search } = options;
+    const { limit: rawLimit = 20, since, search } = options;
+    const limit = Math.min(rawLimit, 500);
 
     let query = `
       SELECT id, title, start, end

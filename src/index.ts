@@ -15,7 +15,7 @@ program
 program
   .command('list')
   .description('List meetings')
-  .option('-l, --limit <number>', 'Number of meetings to show', '20')
+  .option('-l, --limit <number>', 'Number of meetings to show (max 500)', '20')
   .option('-s, --since <duration>', 'Show meetings since (e.g., 7d, 24h, 2w)')
   .option('--search <query>', 'Filter by title')
   .action((options) => {
