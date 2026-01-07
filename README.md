@@ -7,14 +7,13 @@ Quill is a macOS app that provides local AI-powered meeting transcriptions and n
 ## Installation
 
 ```bash
-npm install -g quill-cli
+git clone <repo-url>
+cd quill-cli
+npm install
+npm link
 ```
 
-Or run directly with npx:
-
-```bash
-npx quill-cli list
-```
+This makes the `quill` command available globally.
 
 ## Usage
 
